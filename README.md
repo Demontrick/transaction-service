@@ -1,5 +1,5 @@
 # transaction-service
-
+![CI](https://github.com/Demontrick/transaction-service/actions/workflows/ci.yml/badge.svg)
 > Banking microservices don't fail gracefully by accident. 
 > They're built that way.
 
